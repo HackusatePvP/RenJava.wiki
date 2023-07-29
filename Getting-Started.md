@@ -42,7 +42,7 @@ You will also need to include the Maven shading plugin.
 ```
 
 
-
+## Setup Project
 Make sure you reload/refresh your Maven project. Next create your project structure, this includes src and resources folders.
 ![image](https://github.com/HackusatePvP/RenJava/assets/17661627/7f59ceb6-993f-4b1d-a9c4-30ee15c2e48e)
 
