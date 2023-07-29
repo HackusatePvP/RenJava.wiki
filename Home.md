@@ -1,6 +1,7 @@
 # RenJava Wiki
 
 ## Table of contents
+* [Getting Started](https://github.com/HackusatePvP/RenJava/wiki/Getting-Started)
 
 ## Troubleshoot
 
