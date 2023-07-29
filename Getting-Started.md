@@ -1,4 +1,3 @@
-# Getting Started
 You will need the following installed:
 * IDE (Intellij/Eclipse)
 * Java JDK 17
