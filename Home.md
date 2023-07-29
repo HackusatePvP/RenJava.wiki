@@ -45,17 +45,16 @@ Part that is needed.
  
 ### UnSupportedClassVersion
 This error occurs when you compile your version with the wrong java version.
-    52 = Java 8
-    53 = Java 9
-    54 = Java 10
-    55 = Java 11
-    56 = Java 12
-    57 = Java 13
-    58 = Java 14
-    59 = Java 15
-    60 = Java 16
-    61 = Java 17
-
+* 52 = Java 8
+* 53 = Java 9
+* 54 = Java 10
+* 55 = Java 11
+* 56 = Java 12
+* 57 = Java 13
+* 58 = Java 14
+* 59 = Java 15
+* 60 = Java 16
+* 61 = Java 17
 RenJa is built using Java 17. Make sure your project sdk is set to java 17 and the compiler options inside of your pom.xml. (RenJa may be using a different Java version. Check the [readme]().
 
 ## Contact
