@@ -1,3 +1,5 @@
+Wiki is under construction. There may be parts that are outdated and unfinished.
+
 ## Table of contents
 * [Getting Started](https://github.com/HackusatePvP/RenJava/wiki/Getting-Started)
 
