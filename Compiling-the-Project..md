@@ -1,4 +1,3 @@
-# Compiling the Project.
 Make sure you have at least setup the main menu of your game or the jar will not launch.
 
 ## Maven
