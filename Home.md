@@ -6,7 +6,7 @@
 
 ### Known Errors
 * [no main manifest attribute](https://github.com/HackusatePvP/RenJava/wiki/No-main-mainifest)
-* [UnsupportedClassVersionError]()
+* [UnsupportedClassVersionError](https://github.com/HackusatePvP/RenJava/wiki/UnsupportedClassVersionError)
 * [not loading renjava class]()
 
 ## Contact
