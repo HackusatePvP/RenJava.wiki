@@ -4,4 +4,9 @@
 
 ## Troubleshoot
 
+### Known Errors
+* [no main manifest attribute]()
+* [UnsupportedClassVersionError]()
+* [not loading renjava class]()
+
 ## Contact
