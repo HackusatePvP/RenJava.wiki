@@ -55,6 +55,7 @@ This error occurs when you compile your version with the wrong java version.
 * 59 = Java 15
 * 60 = Java 16
 * 61 = Java 17
+
 RenJa is built using Java 17. Make sure your project sdk is set to java 17 and the compiler options inside of your pom.xml. (RenJa may be using a different Java version. Check the [readme]().
 
 ## Contact
