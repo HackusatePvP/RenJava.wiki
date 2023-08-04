@@ -1,4 +1,3 @@
-# Scenes
 RenScene aka scenes is a class that resembles a frame in your game. Visual novel games unlike most games are just a more complicated slideshow. These slides are better known as scenes or frames. There are different types of scenes and more to come in the future. The most common type of scene is an image scene which is typically used for character dialogue. Image scene contains an image and text, text is optional but we'll get to that later down the road. The next type of scene is an intractable scene. I know that isn't actually a word but view it as a scene in which the player can interact (click) with. A good example of this type is a map or navigating through a location. The next type of scene is a animation scene which plays a video as the background.
 
 Keep in mind each scene needs to be apart of a [story](https://github.com/HackusatePvP/RenJava/wiki/Creating-Stories).
