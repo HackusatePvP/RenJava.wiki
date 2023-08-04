@@ -14,7 +14,7 @@ public class MyMainCharacter extends MainCharacter {
     }
 }
 ```
-Okay let's process what we just did. We created a main character which requires three things; id, name, color. The idea is used as a unique identifier for the character. The name is self explanatory and the color is the color display of the character. Let's create this character in our function.
+Okay let's process what we just did. We created a main character which requires three things; id, name, color. The id is used as a unique identifier for the character. The name is self explanatory and the color is the color display of the character. Let's create this character in our function.
 
 ```java
 @Override
