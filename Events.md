@@ -28,3 +28,37 @@ This goes right inside the class we just created. Next you will have to register
     }
 ```
 You can create as many EventListener classes as you want. 
+
+## Create your own Events
+You can also create your own events.
+
+```java
+public class ExampleEvent extends Event {
+    // Here you can put any form of data.
+    // If are you confused on this part ask yourself what is the purpose of the event.
+
+    // I'm just going to require a string as this event really has no purpose because it's an example. Your events should have a purpose.
+    private final String string;
+
+    /**
+     * A Constructor is required or well should be... You can technically have empty events but that is not common.
+     * @param string This is just an example value and serves no real purpose.
+     */
+    public ExampleEvent(String string) {
+        this.string = string;
+    }
+
+    // Make sure you add getter methods to your data. You can even do setters if you want.
+    public String getString() {
+        return string;
+    }
+}
+```
+
+When you create an event you will have to call the event to be executed.
+
+```java
+ExampleEvent event = new ExampleEvent("This is an example event");
+RenJava.callEvent(event);
+```
+
