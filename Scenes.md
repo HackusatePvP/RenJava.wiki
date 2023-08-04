@@ -7,8 +7,15 @@ Keep in mind each scene needs to be apart of a [story](https://github.com/Hackus
 Like said above a image scene contains an image which is the background image and text.
 ![image](https://github.com/HackusatePvP/RenJava/assets/17661627/3ed548c4-f584-412d-9287-c4c4f28cf717)
 
+An image scene doesn't require text or a character but in most cases you will use one. You can see how characters are created [here]()
 ```java
+YukiCharacter yuki = (YukiCharacter) getCharacter("yuki");
 ImageScene scene = new ImageScene("intro-scene-1", yuki, "Hello Ren!", new ImageLoader("story/intro/background1.png"));
+story.addScene(scene); // Like said above you need to have a story created before you can add scenes.
+```
+If you do not want a character and only wish to display an image you can set the values to null or empty. There's not many reasons why you would want only an image but its optional for just in case.
+```java
+ImageScene scene = new ImageScene("intro-scene-1", null, null, new ImageLoader("story/intro/background1.png"));
 story.addScene(scene); // Like said above you need to have a story created before you can add scenes.
 ```
 Image scenes are very easy and there is typically no events tied to them. Image scenes end and start on their which is determined by your story.
