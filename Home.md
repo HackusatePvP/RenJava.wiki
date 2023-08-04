@@ -2,6 +2,8 @@ Wiki is under construction. There may be parts that are outdated and unfinished.
 
 ## Table of contents
 * [Getting Started](https://github.com/HackusatePvP/RenJava/wiki/Getting-Started)
+* [Creating your story](https://github.com/HackusatePvP/RenJava/wiki/Creating-Stories)
+* [Events](https://github.com/HackusatePvP/RenJava/wiki/Events)
 
 ## Troubleshoot
 Below is all the known issues that occur when setting up the project. Use `control f` to find your error. If its not listed create an issue report.
