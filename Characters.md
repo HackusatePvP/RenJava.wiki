@@ -1,4 +1,3 @@
-# Characters 
 Characters are objects that resemble a character in your game. These objects can contain your own data and there is a lot of freedom you have with them. All characters have to be created before the story is created. I recommend creating the characters in the function `createBaseData()`, but before we do that we must create a character class. There are two types of character classes Character and MainCharacter. First let's create the main character of the story.
 
 ```java
