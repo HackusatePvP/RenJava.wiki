@@ -3,6 +3,7 @@ Wiki is under construction. There may be parts that are outdated and unfinished.
 ## Table of contents
 * [Getting Started](https://github.com/HackusatePvP/RenJava/wiki/Getting-Started)
 * [Creating your story](https://github.com/HackusatePvP/RenJava/wiki/Creating-Stories)
+* [Scenes](https://github.com/HackusatePvP/RenJava/wiki/Scenes)
 * [Events](https://github.com/HackusatePvP/RenJava/wiki/Events)
 
 ## Troubleshoot
