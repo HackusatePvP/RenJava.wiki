@@ -41,9 +41,9 @@ MainCharacter mc = new ExampleMainCharacter("ren", "Ren", Color.PINK);
 ExampleStory story = new ExampleStory("example"); // From this point forward you cannot make another story with the name "example".
 ImageScene scene1 = new ImageScene("example-scene-1", mc, "This is the first scene as it was added to the story first.", new ImageLoader("story/intro/background1.png"));
 story.addScene(scene1); // Adds the first scene
-ImageScene scene2 = new ImageScene("example-scene-1", mc, "This is the second scene because it was added to the story after the first scene.", new ImageLoader("story/intro/background1.png"));
+ImageScene scene2 = new ImageScene("example-scene-2", mc, "This is the second scene because it was added to the story after the first scene.", new ImageLoader("story/intro/background1.png"));
 story.addScene(scene2); // Adds the second scene
-ImageScene scene3 = new ImageScene("example-scene-1", mc, "This is the last scene as it was the last scene to be added to the story", new ImageLoader("story/intro/background1.png"));
+ImageScene scene3 = new ImageScene("example-scene-3", mc, "This is the last scene as it was the last scene to be added to the story", new ImageLoader("story/intro/background1.png"));
 story.addScene(scene3); // Adds the last scene.
 ```
 Make sense? Well hopefully as its a very important concept to understand.
