@@ -27,9 +27,7 @@ public void createBaseData() {
 
 Once our character is created it is stored in the RenJava class. I recommend creating your own getInstance for your class but you can use the RenJava class if you want.
 ```java
-MyMainCharacter mc = RenJava.getInstance().getCharacter("mc); // This is red because you have to cast MainCharacter to getCharacter.
-// The following should be used instead
-MyMainCharacter mc = (MyMainCharacter) RenJava.getInstance().getCharacter("mc);
+MyMainCharacter mc = (MyMainCharacter) RenJava.getInstance().getCharacter("mc); // You have to cast your own class to getCharacter()
 
 // Now you can get data from the class
 mc.getMoney();
