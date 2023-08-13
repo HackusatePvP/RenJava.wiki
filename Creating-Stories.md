@@ -62,7 +62,7 @@ introStory.onEnd(event -> {
     chapterOneStory.start(); // Starts the chapter 1 story.
 });
 ```
-There is way more you can do with these events such as achievements quest completions and so on. The main goal of RenJava is not to limit you on what you can do, think big. There is a few more story events you can call the next bug one being the `onStart()`.
+There is way more you can do with these events such as achievements quest completions and so on. The main goal of RenJava is not to limit you on what you can do, think big. There is a few more story events you can call the next big one being the `onStart()`.
 ```java
 chapterOneStory.onStart(event -> {
     // Called when the chapter one story's first scene is displayed. 
