@@ -17,5 +17,7 @@ Okay but why is javadoc so important? Because all API changes regarding RenJava 
 ## Errors
 Your project may have errors once you have updated in may be caused by API changes in the framework. Sometimes classes can get moved around so if the class doesn't exist remove the import and try re-importing it. Some classes can also have name changes if that's the case this wiki should be updated to reflect any class name changes.
 
+Functions can also be moved around and straight up removed if its not necessary. It's very useful if you can view the source code while coding your own game. 
+
 ## All set
 Once your project is all set with no errors just re-compile it and get the game ready for production. 
