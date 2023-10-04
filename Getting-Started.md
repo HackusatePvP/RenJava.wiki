@@ -44,7 +44,8 @@ You will also need to include the Maven shading plugin.
 
 ## Setup Project
 Make sure you reload/refresh your Maven project. Next create your project structure, this includes src and resources folders.
-![image](https://github.com/HackusatePvP/RenJava/assets/17661627/7f59ceb6-993f-4b1d-a9c4-30ee15c2e48e)
+![image](https://github.com/HackusatePvP/RenJava/assets/17661627/ae1d6cf0-17a1-4b88-a847-0b8cffee3831)
+
 
 You **DO NOT** need to create a Main class. The framework already comes with a Main class. Create a class which represents the entry point for your game. In my case I create `RenTest.java`, you can use the name of your game for the class; `MyAwesomeGame.java`. Once the class is created simply make the class extend `RenJava`
 ```java
@@ -76,6 +77,16 @@ public class RestTest extends RenJava {
     @Override
     public MainTitleScreenView buildTitleScreen() {
         return null;
+    }
+
+    @Override
+    public void createStory() {
+        new IntroStory("intro");
+    }
+
+    @Override
+    public void start() {
+        getStoryManager().getStory("intro").start();
     }
 }
 
@@ -110,6 +121,16 @@ public class RestTest extends RenJava {
     @Override
     public MainTitleScreenView buildTitleScreen() {
         return null;
+    }
+
+    @Override
+    public void createStory() {
+        new IntroStory("intro");
+    }
+
+    @Override
+    public void start() {
+        getStoryManager().getStory("intro").start();
     }
 }
 ```
