@@ -8,6 +8,11 @@ public class ExampleStory extends Story {
     public ExampleStory(String id) {
         super(id);
     }
+
+    @Override
+    public void init() {
+      // Add scenes here.
+    }
 }
 ```
 The id of the story is very important especially when coding events and choices later down the road. The id should be simple and easy to remember but each story must have a unique id. 
@@ -19,10 +24,14 @@ public void createStory() {
 ```
 Next we can add scenes to the story. (Note you will not have these assets and you will have to replace images I use with ones of your own.). You can also define characters variables that were created earlier in the `createBaseData()` function. In the example below we will create a simple image scene that contains a character and their dialogue, this is the most common type of scene is visual novels. 
 ```java
-// Define character(s). You can define all characters here as long as they were created above.
-MainCharacter mc = new ExampleMainCharacter("ren", "Ren", Color.PINK);
-ExampleStory story = new ExampleStory("example"); // From this point forward you cannot make another story with the name "example".
-ImageScene scene = new ImageScene("example-scene-1", mc, "Hell my name is Ren.", new ImageLoader("story/intro/background1.png"));
+@Override
+public void init() {
+  // Define character(s). You can define all characters here as long as they were created above.
+  MainCharacter mc = new ExampleMainCharacter("ren", "Ren", Color.PINK);
+  ExampleStory story = new ExampleStory("example"); // From this point forward you cannot make another story with the name "example".
+  ImageScene scene = new ImageScene("example-scene-1", mc, "Hell my name is Ren.", new ImageLoader("story/intro/background1.png"));
+}
+
 ```
 In the image scene we are introduced to a new object called `ImageLoader`. Image loader will load any image inside of the `images` directory inside the `game` folder. 
 ![image](https://github.com/HackusatePvP/RenJava/assets/17661627/fa82c3be-f6f2-40c3-8a02-2b04406d6efa)
@@ -31,20 +40,21 @@ You can also make sub directories inside the images folder.
 
 ![image](https://github.com/HackusatePvP/RenJava/assets/17661627/226cc203-4fb3-4982-b9c1-3be9118ba904)
 
-Image loader is a very important util and one that you will use frequently. Next you need to add the scene to the story, keep in mind the story will be ordered by insertion.
+Image loader is a very important utility and one that you will use frequently. Next you need to add the scene to the story, keep in mind the story will be ordered by insertion.
 ```java
 story.addScene(scene);
 ```
 Let's take a look at how ordering works for the visual learners.
 ```java
-MainCharacter mc = new ExampleMainCharacter("ren", "Ren", Color.PINK);
-ExampleStory story = new ExampleStory("example"); // From this point forward you cannot make another story with the name "example".
-ImageScene scene1 = new ImageScene("example-scene-1", mc, "This is the first scene as it was added to the story first.", new ImageLoader("story/intro/background1.png"));
-story.addScene(scene1); // Adds the first scene
-ImageScene scene2 = new ImageScene("example-scene-2", mc, "This is the second scene because it was added to the story after the first scene.", new ImageLoader("story/intro/background1.png"));
-story.addScene(scene2); // Adds the second scene
-ImageScene scene3 = new ImageScene("example-scene-3", mc, "This is the last scene as it was the last scene to be added to the story", new ImageLoader("story/intro/background1.png"));
-story.addScene(scene3); // Adds the last scene.
+@Override
+public void init() {
+  // Define character(s). You can define all characters here.
+  MainCharacter mc = new ExampleMainCharacter("ren", "Ren", Color.PINK);
+  
+  this.addScene(new ImageScene("example-scene-1", mc, "This is the first scene as it was added to the story first.", new ImageLoader("story/intro/background1.png")));
+  this.addScene(new ImageScene("example-scene-2", mc, "This is the second scene because it was added to the story after the first scene.", new ImageLoader("story/intro/background1.png")));
+  this.addScene(new ImageScene("example-scene-3", mc, "This is the last scene as it was the last scene to be added to the story", new ImageLoader("story/intro/background1.png")));
+}
 ```
 Make sense? Well hopefully as its a very important concept to understand.
 
