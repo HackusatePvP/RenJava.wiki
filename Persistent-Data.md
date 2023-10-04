@@ -40,6 +40,7 @@ public void createBaseData() {
 ```
 
 ## Practical Examples
+**WARNING** This section is outdated. Characters are already registered as data classes, however the example below still explains the concept (as long as its not a character class.)
 In most cases you probably want to store data inside your character classes. Let's say for this example I want to store a characters money level and xp for my adventure visual novel.
 ```java MyRenJavaClass
 @Override
