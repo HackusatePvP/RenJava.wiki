@@ -53,9 +53,9 @@ import me.piitex.renjava.RenJava;
 import me.piitex.renjava.gui.SplashScreenView;
 import me.piitex.renjava.gui.title.MainTitleScreenView;
 
-public class RestTest extends RenJava {
+public class YourGame extends RenJava {
     
-    public RestTest(String name, String author, String version) {
+    public YourGame(String name, String author, String version) {
         super(name, author, version);
     }
 
@@ -97,9 +97,9 @@ import me.piitex.renjava.RenJava;
 import me.piitex.renjava.gui.SplashScreenView;
 import me.piitex.renjava.gui.title.MainTitleScreenView;
 
-public class RestTest extends RenJava {
+public class YourGame extends RenJava {
 
-    public RestTest() {
+    public YourGame() {
         super("Ren Test Game", "piitex", "1.0");
     }
 
