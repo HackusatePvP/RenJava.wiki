@@ -40,13 +40,14 @@ public void createBaseData() {
 ```
 
 ## Practical Examples
-**WARNING** This section is outdated. Characters are already registered as data classes, however the example below still explains the concept (as long as its not a character class.)
 In most cases you probably want to store data inside your character classes. Let's say for this example I want to store a characters money level and xp for my adventure visual novel.
 ```java MyRenJavaClass
 @Override
 public void createBaseData() {
-   MyMainCharacter mc = new MyMainCharacter("mc", "To set by User Input", Color.WHITE); // This is a class which extends MainCharacter
-   this.registerData(mc);
+   new MyMainCharacter("mc", "To set by User Input", Color.WHITE); // This is a class which extends MainCharacter
+   // Character classes are already registered as data classes when they are created.
+   // If its not a character class you will have to register it.
+   // this.registerData(new MyPersistentDataClass());
 }
 ```
 
@@ -83,7 +84,6 @@ public class MyMainCharacter extends MainCharacter implements PersistentData {
     }
 }
 ```
-When we create our character we can register it using `RenJava#registerData(PersistentData data)`
 
 ## Save Files
 Save files are rather simple and they are easy to edit. Keep in mind there is currently no encryption done to stop users from editing save files and there most likely won't be added encryption later on either. Save files work simiilar to YAML for its format.
