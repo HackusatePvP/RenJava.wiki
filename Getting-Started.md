@@ -61,7 +61,7 @@ public class YourGame extends RenJava {
 
     @Override
     public void preEnabled() {
-        
+
     }
 
     @Override
@@ -75,18 +75,18 @@ public class YourGame extends RenJava {
     }
 
     @Override
-    public MainTitleScreenView buildTitleScreen() {
+    public Menu buildTitleScreen() {
         return null;
     }
 
     @Override
     public void createStory() {
-        new IntroStory("intro");
+
     }
 
     @Override
     public void start() {
-        getStoryManager().getStory("intro").start();
+
     }
 }
 
@@ -119,20 +119,20 @@ public class YourGame extends RenJava {
     }
 
     @Override
-    public MainTitleScreenView buildTitleScreen() {
+    public Menu buildTitleScreen() {
         return null;
     }
 
     @Override
     public void createStory() {
-        new IntroStory("intro");
+
     }
 
     @Override
     public void start() {
-        getStoryManager().getStory("intro").start();
+
     }
 }
 ```
 
-That's it! You now have a working RenJa project.
+That's it! You will now have to build a main title screen menu.
