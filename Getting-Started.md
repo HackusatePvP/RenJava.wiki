@@ -47,7 +47,7 @@ Make sure you reload/refresh your Maven project. Next create your project struct
 ![image](https://github.com/HackusatePvP/RenJava/assets/17661627/ae1d6cf0-17a1-4b88-a847-0b8cffee3831)
 
 
-You **DO NOT** need to create a Main class. The framework already comes with a Main class. Create a class which represents the entry point for your game. In my case I create `RenTest.java`, you can use the name of your game for the class; `MyAwesomeGame.java`. Once the class is created simply make the class extend `RenJava`
+You **DO NOT** need to create a Main class. The framework already comes with a Main class. Create a class which represents the entry point for your game. In my case I create `YourGame.java`, you can use the name of your game for the class; `MyAwesomeGame.java`. Once the class is created simply make the class extend `RenJava`
 ```java
 import me.piitex.renjava.RenJava;
 import me.piitex.renjava.gui.SplashScreenView;
