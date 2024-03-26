@@ -2,7 +2,7 @@
 This is a full guide to setup a RenJava application and run it. Note, this is a Windows 10/11 guide. The project is compatible with Linux and Mac but the instructions may vary. There is a lot of spoon feeding as I want this guide to help those who have never used Java before.
 
 ## Requirements
-* Java - Please look at the [README.md]() for the exact java version you need.
+* Java - Please look at the [README.md]() for the exact java version you need. (Can install this within Intellij)
 * IDEA - (Integrated development environment application). I will be using [IntelliJ Community]() for this guide.
 
 ## Installing RenJava
@@ -13,7 +13,11 @@ Next open the folder with Intellij. You will have to trust the project to use it
 ![open](https://github.com/HackusatePvP/RenJava/assets/17661627/1b1fa5a5-b7e6-4d66-be36-be6f353684eb)
 ![trust](https://github.com/HackusatePvP/RenJava/assets/17661627/27369fb8-acdc-41c7-ae90-bef13e55be17)
 
-Next in the Maven side panel run `mvn install`.
+Now you will have to setup the project SDK (software development kit) to the Java version requirement. You can download JDK (java development kit) from Intellij if you do not have it installed already. Select `File -> Project Structure -> Project`. Then click on the SDK drop down box and select the proper JDK or `Download JDK`. Set the language level to the correct Java version. Now click on the `Modules` side menu option. Select the Language level drop down box and set it the correct Java version. At the bottom of the menu click `Apply` and exit the menu. 
+
+![image](https://github.com/HackusatePvP/RenJava/assets/17661627/526cb852-fdd4-44d2-8e8b-1c761c7a8124)
+
+Next in the Maven side panel run `mvn install`. This will create a couple of jar files in the `target` directory.
 
 ![maven control](https://github.com/HackusatePvP/RenJava/assets/17661627/63af74c9-bd8d-4bac-8cec-0673b7f912e0)
 ![mvn run](https://github.com/HackusatePvP/RenJava/assets/17661627/356672a0-fa1b-4d1b-92b6-51005a2560ce)
