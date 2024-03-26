@@ -1,3 +1,4 @@
 - [Home](https://github.com/HackusatePvP/RenJava/wiki)
 - [Installation](https://github.com/HackusatePvP/RenJava/wiki/Getting-Started)
   - [Assets](https://github.com/HackusatePvP/RenJava/wiki/Default-Assets)
+  - [Compiling/Building Project](https://github.com/HackusatePvP/RenJava/wiki/Compiling-Project)
