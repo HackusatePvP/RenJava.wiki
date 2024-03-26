@@ -2,8 +2,9 @@
 This is a full guide to setup a RenJava application and run it. Note, this is a Windows 10/11 guide. The project is compatible with Linux and Mac but the instructions may vary. There is a lot of spoon feeding as I want this guide to help those who have never used Java before.
 
 ## Requirements
-* Java - Please look at the [README.md]() for the exact java version you need. (Can install this within Intellij)
-* IDEA - (Integrated development environment application). I will be using [IntelliJ Community]() for this guide.
+* Java - Please look at the [README.md](https://github.com/HackusatePvP/RenJava/blob/master/README.md) for the exact java version you need. (Can install this within Intellij)
+* IDEA - (Integrated development environment application). I will be using [IntelliJ Community](https://www.jetbrains.com/idea/download/) for this guide.
+  * Note: You will have to scroll down for community. I do not recommend installing the Ultimate Edition.
 
 ## Installing RenJava
 You can clone RenJava using the GitHub desktop application or Git commands. You can also download it as a zip and extract it to your projects folder.
