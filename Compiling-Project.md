@@ -15,4 +15,7 @@ java -jar Your Jar File Name.jar
 ```
 
 Now launch the jar file. If you get an error that says `java is not recognize as an internal or external command.` Run the file within Intellij.
-Now your application should start and you should see a window pop up.
+Now your application should start and you should see a window pop up. Please note that the above is not the solution to the problem. You must have Java installed onto your computer.
+
+## Distributing Game
+This part of the wiki is under construction. 
