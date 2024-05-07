@@ -1,17 +1,12 @@
 # Assets
-By default RenJava does not come with assets, however, RenJava is built to support RenPy assets. You can get RenPy assets by downloading the [renpy-sdk](https://www.renpy.org/latest.html). You will have to create a new RenPy project and select the color theme you want (the rest of the options don't matter)
+RenJava supports assets from [RenPy]. To install a limited number of these assets you can use the [RenJavaSDK]().
 
-## Setup Game Directory
-Inside of your intellij project create a new directory at the root level. Typically you want to call this folder `Your Game Name-version`(Hero Adventure-1.0.0). 
+## RenJavaSDK
+RenJavaSDK is a jar file which assimilates your development environment and create distractable(s) for your game. Install the jar file inside of the root directory of your intellij project folder (should be where the pom.xml file is located). Next you will have to run the jar file using the proper java version. Check the readme for the correct information. `java -jar  RSDK-1.0-SNAPSHOT.jar`
 
-![image](https://github.com/HackusatePvP/RenJava/assets/17661627/ccfa8b63-ba3c-42a2-bea6-5b822000420e)
+## Parameters
+* --noclean -This will disable auto deletion of the downloaded jdks. Recommended for development use not recommended for production. Download the latest version before distrusting your game.
+* --noconsole -This will create scrips which use the `javaw` command. (Disable console output)
+* --color [color] -This will install a default color preset (Only works for first time use.)
 
-Navigate so you are inside of this folder. Next create a new folder called `game` and inside that folder create `images`.
-
-![image](https://github.com/HackusatePvP/RenJava/assets/17661627/1279e17c-19ab-4eb0-8222-dedcc024aee9)
-
-Now paste the `gui` folder you got from RenPy into `images`.
-
-![image](https://github.com/HackusatePvP/RenJava/assets/17661627/14bff01b-47be-4cea-a717-3949db7cea8b)
-
-You now have default assets for your game.
+`java -jar  RSDK-1.0-SNAPSHOT.jar --noclean --noconsole --color blue`
