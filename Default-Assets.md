@@ -1,5 +1,5 @@
 # Assets
-RenJava supports assets from [RenPy]. To install a limited number of these assets you can use the [RenJavaSDK]().
+RenJava supports assets from [RenPy](https://www.renpy.org). To install a limited number of these assets you can use the [RenJavaSDK](https://github.com/HackusatePvP/RenJavaSDK).
 
 ## RenJavaSDK
 RenJavaSDK is a jar file which assimilates your development environment and create distractable(s) for your game. Install the jar file inside of the root directory of your intellij project folder (should be where the pom.xml file is located). Next you will have to run the jar file using the proper java version. Check the readme for the correct information. `java -jar  RSDK-1.0-SNAPSHOT.jar`
