@@ -7,7 +7,37 @@ Scenes are frames in a visual novel game. They typically contain a background im
 - ChoiceScene - Contains choices for the player to select.
 - InputScene. Contains an input field.
 
-## RenScene API
+## RenScene and Story
+In order to use and display the scenes you will have to create a story first. The `init()` function is then used to add scenes the story. I like to view stories as chapter and character events. Stories handle and map scenes to display and run them in the proper order. You will also have to map the story to the framework.
+
+```java
+public class MyStory extends Story {
+    
+    public MyStory(String id) {
+        super(id);
+    }
+    
+    @Override
+    public void init() {
+        // Inside this function you need to add your scenes to the story.
+        this.addScene(RenScene scene);
+   
+    }
+}
+```
+
+To register and map the story to the framework, simply create an object instance of the class.
+```java
+public class MyRenJavaClass extends RenJava {
+    ...
+    @Override
+    public void createStory() {
+        new MyStory("my-story");
+    }
+}
+```
+
+### RenScene API
 There are also generic scene functions which can be used to control how the scene plays.
 ```java
     /**
@@ -43,7 +73,7 @@ There are also generic scene functions which can be used to control how the scen
 
 Here is some examples of how you can use these functions.
 ```java
-ImageScene scene = new ImageScene("6", nar, "After some struggle and rolling out of the bed. I make my way into the town.");
+ImageScene scene = new ImageScene("1", nar, "After some struggle and rolling out of the bed. I make my way into the town.");
 scene.onEnd(event -> {
     // Prevents the engine from advancing to the next scene.
     event.setAutoPlayNextScene(false);
@@ -52,10 +82,15 @@ scene.onEnd(event -> {
     RenJava.getInstance().getPlayer().startStory("next-story");
 });
 scene.onStart(event -> {
-    // Start music to set the mood for the scene.
+    // Start music to set the mood for the scene. Sometimes it is best to set music for when the story starts.
     RenJava.getInstance().getTracks().play("happymusic.mp3", true);
 });
 ```
+
+### Story API
+There are a lot of ways to control and manage how stories work and function. You can control specific scenes in a story and event multiple. Stories can also have global controls, such as, setting music for the entire story.
+
+**NOT YET FINISHED.**
 
 ## ImageScene
 Like said previously, the image scene is your standard VN scene. It contains an image and character dialogue. Note, both the image and dialogue can have null values.
