@@ -7,6 +7,11 @@ Wiki is under construction. There may be parts that are outdated and unfinished.
 * [Events](https://github.com/HackusatePvP/RenJava/wiki/Events)
 * [Persistent Data](https://github.com/HackusatePvP/RenJava/wiki/Persistent-Data)
 
+## Source Issues
+Below are solutions to issues for the source code.
+
+"There is an error on line xxxx which is underlined red." First invalidate all caches and restart intellij. (Sorry eclipse users) If that does not work then verify you are using the correct JDK version in both project and module settings. If you are still having the issue then re-download and try again.
+
 ## Troubleshoot
 Below is all the known issues that occur when setting up the project. Use `control f` to find your error. If its not listed create an issue report.
 ### No main manifest attribute
