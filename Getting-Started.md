@@ -14,7 +14,10 @@ Next open the folder with Intellij. You will have to trust the project to use it
 ![open](https://github.com/HackusatePvP/RenJava/assets/17661627/1b1fa5a5-b7e6-4d66-be36-be6f353684eb)
 ![trust](https://github.com/HackusatePvP/RenJava/assets/17661627/27369fb8-acdc-41c7-ae90-bef13e55be17)
 
-Now you will have to setup the project SDK (software development kit) to the Java version requirement. You can download JDK (java development kit) from Intellij if you do not have it installed already. Select `File -> Project Structure -> Project`. Then click on the SDK drop down box and select the proper JDK or `Download JDK`. Set the language level to the correct Java version. Now click on the `Modules` side menu option. Select the Language level drop down box and set it the correct Java version. At the bottom of the menu click `Apply` and exit the menu. 
+Now you will have to setup the project SDK (software development kit) to the Java version requirement. You can download JDK (java development kit) from Intellij if you do not have it installed already. Select `File -> Project Structure -> Project`. Then click on the SDK drop down box and select the proper JDK or `Download JDK`. If you are downloading JDK set the proper version and use amazon-corretto for the second box. Set the language level to the correct Java version. Now click on the `Modules` side menu option. Select the Language level drop down box and set it the correct Java version. At the bottom of the menu click `Apply` and exit the menu.
+
+**IMPORTANT**
+The screenshot below is outdated and shows the incorrect java version. Do not use Java 17. Use the current supported Java version. 
 
 ![image](https://github.com/HackusatePvP/RenJava/assets/17661627/526cb852-fdd4-44d2-8e8b-1c761c7a8124)
 
@@ -30,7 +33,7 @@ Next you need to create your own project. Select `file -> New -> Project.` Ensur
 
 ![new project](https://github.com/HackusatePvP/RenJava/assets/17661627/3af2ab27-a20b-4e66-80e6-01f6ca457436)
 
-When you create the project and open the window intellij should automatically open the pom.xml. If not please open the pom file and paste in the following. Do **NOT** change anything here.
+When you create the project and open the window intellij should automatically open the pom.xml. If not please open the pom file and paste in the following. Do **NOT** change anything here. You can paste this anywhere past the <properties> section.
 ```xml
     <build>
         <plugins>
@@ -61,7 +64,7 @@ After this you will have to add RenJava as a dependency. This step is tricky bec
 
 ![renjava version](https://github.com/HackusatePvP/RenJava/assets/17661627/cf82f5f1-b51c-48e8-b764-15719f81a6fb)
 
-Now paste the following into YOUR projects pom.xml. and replace <version> with the version you got above.
+Now paste the following into YOUR projects pom.xml. and replace <version> with the version you got above. This can go anywhere below the <properties> section.
 ```xml
     <dependencies>
         <dependency>
@@ -135,17 +138,18 @@ Now for the last step. For our class we need to annotate it with `Game` and `Con
 ```java
 package me.piitex.game;
 
-import me.piitex.renjava.Game;
 import me.piitex.renjava.RenJava;
+import me.piitex.renjava.api.Game;
 import me.piitex.renjava.configuration.Configuration;
-import me.piitex.renjava.gui.Menu;
+import me.piitex.renjava.gui.Container;
+import me.piitex.renjava.gui.Window;
 
 @Game(name = "Hero Adventure", author = "piitex", version = "1.0.0")
 @Configuration(title = "{name} {version}", width = 1920, height = 1080)
 public class HeroAdventure extends RenJava {
     @Override
     public void preEnabled() {
-
+        
     }
 
     @Override
@@ -154,12 +158,12 @@ public class HeroAdventure extends RenJava {
     }
 
     @Override
-    public Menu buildSplashScreen() {
+    public Window buildSplashScreen() {
         return null;
     }
 
     @Override
-    public Menu buildTitleScreen() {
+    public Container buildMainMenu(boolean rightClick) {
         return null;
     }
 
