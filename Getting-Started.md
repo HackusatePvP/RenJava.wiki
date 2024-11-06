@@ -100,7 +100,8 @@ Now you should have the following.
 package me.piitex.game;
 
 import me.piitex.renjava.RenJava;
-import me.piitex.renjava.gui.Menu;
+import me.piitex.renjava.gui.Container;
+import me.piitex.renjava.gui.Window;
 
 public class HeroAdventure extends RenJava {
     @Override
@@ -114,12 +115,12 @@ public class HeroAdventure extends RenJava {
     }
 
     @Override
-    public Menu buildSplashScreen() {
+    public Window buildSplashScreen() {
         return null;
     }
 
     @Override
-    public Menu buildTitleScreen() {
+    public Container buildMainMenu(boolean rightClick) {
         return null;
     }
 
