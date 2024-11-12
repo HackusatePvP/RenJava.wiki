@@ -1,5 +1,5 @@
 # Construction
-THIS IS NOT FINISHED!!! ADVISE TO WAIT UNTIL COMPLETED.
+THIS IS NOT FINISHED!!!
 
 # Before You Begin
 Please ensure your machine meets the requirements outlined in the [README](https://github.com/HackusatePvP/RenJava/blob/master/README.md). Next ensure you have the proper Java version installed and you followed the [installation](https://github.com/HackusatePvP/RenJava/wiki/Getting-Started) instructions.
@@ -98,11 +98,15 @@ public Container buildMainMenu(boolean rightClick) {
   return container;
 }
 ```
-
+### Coordinates
 Coordinates is a key element to understand. The coordinates do not work like your stand plot graph. The top left is the starting point (0, 0).
 The bottom right is the end point (max-X, max-Y) typically this is (1920,1080). The window bar is not included in the coordinates. Please excuse the terrible drawing.
 
+![howto](https://github.com/user-attachments/assets/ef87c51e-b5de-440a-aab4-cd0609554e88)
+
 ## Compiling and Executing
-NOT YET COMPLETED
+Now that our main menu is created we can compile and run the project. To compile please run `mvn clean install`. You can do this within the IDEA if it's supported or by command prompt (you need to have maven installed). Once the target jar is compiled move that jar into our testing directory RSDK created. Make sure to overwrite the file. Now run `start.bat` for windows and `start_linux.sh` for Linux.
+
+THE NEXT STEPS ARE UNDER CONSTRUCTION
 
 
