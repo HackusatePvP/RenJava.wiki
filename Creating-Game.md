@@ -102,8 +102,6 @@ public Container buildMainMenu(boolean rightClick) {
 Coordinates is a key element to understand. The coordinates do not work like your stand plot graph. The top left is the starting point (0, 0).
 The bottom right is the end point (max-X, max-Y) typically this is (1920,1080). The window bar is not included in the coordinates. Please excuse the terrible drawing.
 
-![image](https://github.com/user-attachments/assets/d1259633-9474-4635-9316-0e28ea2d0116)
-
 ## Compiling and Executing
 NOT YET COMPLETED
 
