@@ -31,6 +31,8 @@ RenJava is now installed onto your computer. When you run the install command it
 ## Project Setup
 Next you need to create your own project. Select `file -> New -> Project.` Ensure the build system is set to Maven and the language is set to Java. Define the Java jdk to the version RenJava supports. If you do not have a JDK you can download it within Intellij. Configure the advanced settings to properly define the projects group id and artifact. If you are new to maven to keep things simple follow this naming scheme. Group id should be `me.you.game` where you is your alias or name. Artifact should be the name of your game, for the following guide my project and artifact will be called `HeroAdventure`. Next press create.
 
+**IMPORTANT** The screen shot below is outdated. Please do not use Java 17, instead, use the proper java version.
+
 ![new project](https://github.com/HackusatePvP/RenJava/assets/17661627/3af2ab27-a20b-4e66-80e6-01f6ca457436)
 
 When you create the project and open the window intellij should automatically open the pom.xml. If not please open the pom file and paste in the following. Do **NOT** change anything here. You can paste this anywhere past the <properties> section.
@@ -70,7 +72,7 @@ Now paste the following into YOUR projects pom.xml. and replace <version> with t
         <dependency>
             <groupId>me.piitex</groupId>
             <artifactId>RenJava</artifactId>
-            <version>0.0.802-SNAPSHOT</version>
+            <version>0.1.164-beta</version>
         </dependency>
     </dependencies>
 ```
