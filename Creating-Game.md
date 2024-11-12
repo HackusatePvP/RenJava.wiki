@@ -1,7 +1,7 @@
 # Construction
 THIS IS NOT FINISHED!!!
 
-# Before You Begin
+## Before You Begin
 Please ensure your machine meets the requirements outlined in the [README](https://github.com/HackusatePvP/RenJava/blob/master/README.md). Next ensure you have the proper Java version installed and you followed the [installation](https://github.com/HackusatePvP/RenJava/wiki/Getting-Started) instructions.
 
 Please confirm the list.
