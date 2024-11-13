@@ -72,7 +72,7 @@ This process may take a few minutes as it installs necessary sdk files. Now you 
  
 
 ## Customizing Main Menu
-To start we will be customizing the main menu. This will demonstrate the basic functions within the framework. Inside of the HeroAdventure class/file we have a few functions that handle the main menu. The first is a splash-screen `buildSplashScreen()` and the second is the main-screen 'buildMainMenu(boolean rightClick)'. To start we will customize the main menu by adding a background image and a simple overlay.
+To start we will be customizing the main menu. This will demonstrate the basic functions within the framework. Inside of the HeroAdventure class/file we have a few functions that handle the main menu. The first is a splash-screen `buildSplashScreen()` and the second is the main-screen `buildMainMenu(boolean rightClick)`. To start we will customize the main menu by adding a background image and a simple overlay.
 
 ```java
 public Container buildMainMenu(boolean rightClick) {
