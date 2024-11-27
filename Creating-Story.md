@@ -25,7 +25,7 @@ public class IntroStory extends Story {
 ```
 
 ### Adding Scenes
-The `init' function is used to add the scenes to the Story by using the `addScene()` function. Note, you will be able to call this function if the class does not extends Story.
+The 'init' function is used to add the scenes to the Story by using the `addScene()` function. Note, you will be able to call this function if the class does not extends Story.
 
 ```java
 @Override
