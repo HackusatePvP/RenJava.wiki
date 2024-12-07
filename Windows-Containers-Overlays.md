@@ -41,7 +41,7 @@ public void createWindow() {
   // To clear a windows current containers and overlays
   window.clearContainers();
 
-  // Then render again to update
+  // Updating/Refreshing the screen.
   window.render();
 }
 ```

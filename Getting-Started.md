@@ -4,7 +4,7 @@ This is a full guide to setup a RenJava application and run it. Note, this is a 
 ## Requirements
 * Java - Please look at the [README.md](https://github.com/HackusatePvP/RenJava/blob/master/README.md) for the exact java version you need. (Can install this within Intellij)
 * IDEA - (Integrated development environment application). I will be using [IntelliJ Community](https://www.jetbrains.com/idea/download/) for this guide.
-  * Note: You will have to scroll down for community. I do not recommend installing the Ultimate Edition.
+  * Note: Be wary of terms and licenses. Typically, Community Edition is not allowed for commercial purposes. Since this guide is just a demo, there is no commercial intent. This is not legal advice.
 
 ## Installing RenJava
 You can clone RenJava using the GitHub desktop application or Git commands. You can also download it as a zip and extract it to your projects folder.
