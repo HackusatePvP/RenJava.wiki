@@ -292,3 +292,20 @@ Below is the current API documentation which explains some of the parameters nee
 */
 public ImageScene(String id, @Nullable Character character, String dialogue, @Nullable ImageOverlay backgroundImage) {}
 ```
+
+Some of the parameters can be handled to accept null. Character and ImageOverlay can be null.
+```java
+public void init() {
+  // The Character parameter is null which means the textbox nor the dialogue will be rendered.
+  addScene(new ImageScene("1", null, "Dialogue", new ImageOverlay("image.png")));
+
+  // The image is null which will result in a black box being rendered instead.
+  addScene(new ImageScene("2", character, "Dialogue", null));
+
+  // The image was not specified so the engine will use the previous valid image.
+  addScene(new ImageScene("1", null, "Dialogue"));
+}
+```
+
+## Auto-Play Scene
+UNDER CONSTRUCTION! ALL SCENES AND DOCUMENTATION WILL BE ADDED HERE SOON.
