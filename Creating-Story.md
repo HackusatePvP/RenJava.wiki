@@ -86,8 +86,38 @@ addScene(new ImageScene("13", mainCharacter, "I actually did collect one for onc
 addScene(new ImageScene("14", character, "What? You want a cookie for doing one thing right?").onEnd(event -> {
   event.setAutoPlayNextScene(false);
   displayScene("17");
-));
+}));
 addScene(new ImageScene("15", mainCharacter, "Uhhh... No, I grabbed one..."));
 addScene(new ImageScene("16", character, "uhuh. I'm sure."));
+}
+```
+
+### Modifying Variables
+To change game/character variables and to display the changes you will have to refresh the story. You only need to refresh the story if the variable is displayed. This is because stories are initiated when they start and the dialogue is preset. To modify the dialogue you have to re-initiate the story which `refresh()` does. Below are examples on when to refresh and when to not. You do not have to refresh if the variable is displayed in a different story, only on the same story it is needed.
+```java
+public void init() {
+addScene(new ImageScene("1", character, "The potion is 10 gold."));
+addScene(new ImageScene("2", mainCharacter, "That's expensive..."));
+addScene(new ImageScene("3", character, "It's not getting any cheaper."));
+addScene(new ImageScene("4", mainCharacter, "Fine I'll pay... Here's 10 gold.").onEnd(event -> {
+// If the variable is not going to be displayed in text there is no need to refresh the story.
+mainCharacter.setGold(mainCharacter.getGold() - 10);
+}));
+addScene(new ImageScene("5", character, "12 gold. It's 12 gold now."));
+addScene(new ImageScene("6", mainCharacter, "What?"));
+addScene(new ImageScene("7", character, "I said it's not getting any cheaper, 15 gold."));  
+}
+```
+
+```java
+public void init() {
+addScene(new ImageScene("1", character, "Did you just take 100 gold out of my pocket?").onEnd(event -> {
+mainCharacter.setGold(mainCharacter.getGold() + 100);
+            
+// Since the 'getGold()' method is retrieved in the below texts we need to refresh it for it to be updated in the text.
+this.refresh(); // Sometimes the compiler does not like 'refresh();' on it's own and needs to be called with 'this.refresh();
+}));
+addScene(new ImageScene("2", mainCharacter, "Nooo?? Why woul- You dare sully my name with thievery!"));
+addScene(new ImageScene("3", character, "You know I have a spell that can see how much you have. You have " + mainCharacter.getGold() + " gold."));
 }
 ```
