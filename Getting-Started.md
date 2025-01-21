@@ -68,4 +68,4 @@ Download the [binary zip archive](https://maven.apache.org/download.cgi?.) and o
 
 Extract the contents into `C:\Program Files\Maven`. You will have to create the Maven folder which will require administrator privileges. In the windows search bar type `Edit the system environment variables`. A box will pop up and select the button that says `Environment Variables`. A menu will pop up with two boxes. Go to the bottom box that says `System Variables` and locate the variable `Path`. Click on it and select the button that says `Edit`.
 
-A new box will pop up. Press the button that says `New`. Copy `C:\Program Files\Mavem\bin\` into the new text field. Press `Ok` on ALL windows and boxes. Congrats, maven should be installed. Open a new terminal and type `mvn --version` to verify.
+A new box will pop up. Press the button that says `New`. Copy `C:\Program Files\Maven\bin\` into the new text field. Press `Ok` on ALL windows and boxes. Congrats, maven should be installed. Open a new terminal and type `mvn --version` to verify.
