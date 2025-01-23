@@ -37,87 +37,186 @@ public void init() {
 
 Let's break down the ImageScene. The first parameter is the ID. Every scene needs a unique ID. The second parameter is the character. As of right now we do not have a character called `nar`. You can pass `null` to the character but this will make the scene not render a text-box. The third parameter is the dialogue of what the character said. If you passed null for character it is pointless to add dialogue. The last parameter is the ImageOverlay. This is used as the background image. If you wish to render a black screen you can pass `null`.
 
-## Mapping the Story
-Every story needs to be mapped for the engine to play them in correct order. You can map stories within your main class inside the `createStory()` function.
+## Story API
+There are a lot of ways to control and manage how stories work and function. You can control specific scenes in a story and event multiple. Stories can also have global controls, such as, setting music for the entire story.
+
+There are global story events that handle the start and end of those stories.
 ```java
-public class HeroAdventure extends RenJava {
-...
-  public void createStory() {
-    // To map stores we need to create the objects.
-    new IntroStory("id"); // The ID should be changed to intro.
-  }
+Story story = RenJava.getInstance().getStory("story");
+story.onStart(event -> {
+    // Play music when the story starts
+    RenJava.getTracks().playMusic("music.mp3", true);        
+})
+story.onEnd(event -> {
+    // When the story ends start the next one.
+    Story nextStory = RenJava.getInstance().getPlayer().getStory("next-story");
+    nextStory.start();
+})
+```
+
+## Mapping Stories
+All stories must be mapped to the framework in 'createStory()' function. It is not required but highly recommended to do it in chronological order.
+```java
+public class MyGame extends RenJava {
+    ...
+    
+    @Override
+    public void createStory() {
+        new MyFirstStory("story-id");
+        new MySecondStory("second-story");
+        new MyThirdStory("third-story");
+    }
+}
+
+public class MyFirstStory extends Story {
+    
+    public MyFirstStory(String id) {
+        super(id);
+    }
+    
+    @Override
+    public void init() {
+        // Add scenes here.
+    }
 }
 ```
 
-### Story pathing
-You can instruct the story to display scenes in a specific order using events. The following is a choice scene where the player can choose their route.
+You can also map stories within the story constructor. I do not recommend doing it this way but as I find it personally harder to keep track.
 ```java
-@Override
-public void init() {
-ChoiceScene choiceScene = new ChoiceScene("5");
-choiceScene.addChoice(new Choice("no", "Lay in bed all day."));
-choiceScene.addChoice(new Choice("yes", "Get up."));
+public class MyFirstStory extends Story {
+    
+    public MyFirstStory(String id) {
+        super(id);
+        new MySecondStory("second-story");
+    }
+    
+    @Override
+    public void init() {
+        // Add scenes here.
+    }
+}
+
+public class MySecondStory extends Story {
+
+    public MySecondStory(String id) {
+        super(id);
+        new MyThirdStory("third-story");
+    }
+
+    @Override
+    public void init() {
+        // Add scenes here.
+    }
+}
+```
+
+
+## Branching Stories
+The main aspect of VN games are the different routes a player can take, the way a story can shape itself with the players decisions. The API was shaped around this idea and mechanic. Players can make choices by using the ChoiceScene.
+```java
+ChoiceScene choiceScene = new ChoiceScene("4");
+choiceScene.addChoice(new Choice("help", "Help the injured women."));
+choiceScene.addChoice(new Choice("run", "Save yourself."));
+
+// To control how the story takes place depending on the action they chose
 choiceScene.onChoice(event -> {
-  if (event.getChoice().getId().equalsIgnoreCase("yes")) {
-    // Instead of calling addScene(); We have to use the displayScene function first.
-    displayScene("6");
-  }
-  if (event.getChoice().getId().equalsIgnoreCase("no")) {
-    displayScene("8");
-  }
-  });
-}
+    // This is an action listener. The code here is called when they click a choice.
+    Choice choice = event.getChoice(); // Gets the choice button they clocked.   
+    if (choice.getId().equalsIgnoreCase("help")) {
+        // The player selected the help choice
+    } else if (choice.getID().equalsIgnoreCase("run")) {
+        // The player decided to run away
+    }
+})
 ```
 
-It doesn't just have to be choice scenes either. You can path the story by choices the player had made along the way and achieve unique dialogue.
+Events are the main function to shape your story. Different scenes may have specific events built in them while some may not. All scenes will have start and end events.
+It is imperative you pick the proper scene to shape your story.
+
+There are a few ways you can map your story with different routes. Depending on the impact of the decision you may have to create a separate story entirely. The below is an example of dealing with different choices in the same story.
 ```java
-@Override
-public void init() {
-ImageScene imageScene = new ImageScene("12", character, "I bet you went out there without a potion... Idiot.");
-imageScene.onEnd(event -> {
-  event.setAutoPlayNextScene(false); // Very important! Prevents the engine from auto-playing next scene.
-  if (mainCharacter.collectPotion()) {
-    displayScene("13");  
-  } else {
-    displayScene("15");
-  }
+ChoiceScene choiceScene = new ChoiceScene("1");
+choiceScene.addChoice(new Choice("help", "Help the injured women."));
+choiceScene.addChoice(new Choice("run", "Save yourself."));
+
+// To control how the story takes place depending on the action they chose
+choiceScene.onChoice(event -> {
+    // This is an action listener. The code here is called when they click a choice.
+    Choice choice = event.getChoice(); // Gets the choice button they clocked.   
+    if (choice.getId().equalsIgnoreCase("help")) {
+        // The player selected the help choice
+        
+        // Lets say this decision isn't important and it only ahieves a couple of lines of unique dialogue.
+        // We can skip down to that specific part of the dialogue.
+        displayScene("3");
+    } else if (choice.getId().equalsIgnoreCase("run")) {
+        // The player decided to run away
+        displayScene("2");
+    }
 });
-addScene(new ImageScene("13", mainCharacter, "I actually did collect one for once. So, ha."));
-addScene(new ImageScene("14", character, "What? You want a cookie for doing one thing right?").onEnd(event -> {
-  event.setAutoPlayNextScene(false);
-  displayScene("17");
-}));
-addScene(new ImageScene("15", mainCharacter, "Uhhh... No, I grabbed one..."));
-addScene(new ImageScene("16", character, "uhuh. I'm sure."));
-}
+
+addScene(new ImageScene("2", mc, "I can't risking my life here. I've put everything on the line. I must live.")
+    .onEnd(event -> {
+        // When this event ends we do not want it to play the dialogue that shows when they saved the women.
+        event.setAutoPlayNextScene(false); // This is very important!!! Stories will automatically run the game and play the next scene. We need to disable this behavior to properly display the scenes.
+        displayScene("4");
+    }));
+
+addScene(new ImageScene("3", mc, "Here, take my hand. We must hurry!")
+    .onEnd(event -> {
+        event.setAutoPlayNextScene(false); 
+        displayScene("4");
+    }));
+
+addScene(new ImageScene("4", mc, "I got out, though barely. That was a lot closer than I ever wanted to."));
 ```
 
-### Modifying Variables
-To change game/character variables and to display the changes you will have to refresh the story. You only need to refresh the story if the variable is displayed. This is because stories are initiated when they start and the dialogue is preset. To modify the dialogue you have to re-initiate the story which `refresh()` does. Below are examples on when to refresh and when to not. You do not have to refresh if the variable is displayed in a different story, only on the same story it is needed.
+This is how you would do everything in a separate story. I highly recommend this method especially for complex and important decisions. Simple ones that only achieve a different string of dialogue are easier the other way.
 ```java
-public void init() {
-addScene(new ImageScene("1", character, "The potion is 10 gold."));
-addScene(new ImageScene("2", mainCharacter, "That's expensive..."));
-addScene(new ImageScene("3", character, "It's not getting any cheaper."));
-addScene(new ImageScene("4", mainCharacter, "Fine I'll pay... Here's 10 gold.").onEnd(event -> {
-// If the variable is not going to be displayed in text there is no need to refresh the story.
-mainCharacter.setGold(mainCharacter.getGold() - 10);
-}));
-addScene(new ImageScene("5", character, "12 gold. It's 12 gold now."));
-addScene(new ImageScene("6", mainCharacter, "What?"));
-addScene(new ImageScene("7", character, "I said it's not getting any cheaper, 15 gold."));  
-}
+ChoiceScene choiceScene = new ChoiceScene("1");
+choiceScene.addChoice(new Choice("help", "Help the injured women."));
+choiceScene.addChoice(new Choice("run", "Save yourself."));
+
+// To control how the story takes place depending on the action they chose
+choiceScene.onChoice(event -> {
+    // This is an action listener. The code here is called when they click a choice.
+    Choice choice = event.getChoice(); // Gets the choice button they clocked.   
+    if (choice.getId().equalsIgnoreCase("help")) {
+        // The player selected the help choice
+        SaveCompanionStory saveStory = (SaveCompanionStory) RenJava.getInstance().getPlayer().getStory("save-companion");
+        saveStory.start();
+    } else if (choice.getId().equalsIgnoreCase("run")) {
+        // The player decided to run away
+        LeaveCompanionStory leaveStory = (LeaveCompanionStory) RenJava.getInstance().getPlayer().getStory("leave-companion");
+        leaveStory.start();
+    }
+});
 ```
 
+### Chaining Stories
+You can chain stories so they play after each-other. You can do this by calling the `.start()` function inside the scene events. Or can you do so by mapping the stories after each one.
 ```java
-public void init() {
-addScene(new ImageScene("1", character, "Did you just take 100 gold out of my pocket?").onEnd(event -> {
-mainCharacter.setGold(mainCharacter.getGold() + 100);
-            
-// Since the 'getGold()' method is retrieved in the below texts we need to refresh it for it to be updated in the text.
-this.refresh(); // Sometimes the compiler does not like 'refresh();' on it's own and needs to be called with 'this.refresh();
-}));
-addScene(new ImageScene("2", mainCharacter, "Nooo?? Why woul- You dare sully my name with thievery!"));
-addScene(new ImageScene("3", character, "You know I have a spell that can see how much you have. You have " + mainCharacter.getGold() + " gold."));
+
+// This is the final scene in the story. Once it ends play the next story
+addScene(new ImageScene("4", mc, "I got out, though barely. That was a lot closer than I ever wanted to.")
+    .onEnd(event -> {
+        NextStory nextStory = RenJava.getInstance().getPlayer().getStory("next-story");
+        nextStory.start();
+    }));
+```
+
+To map stories in a specific order.
+```java
+public class MyStory extends Story {
+    
+    public MyStory() {
+        super("my-story");
+        onEnd(event -> {
+            // This is called when the story has reached its end.
+            // Call next story
+            NextStory nextStory = RenJava.getInstance().getPlayer().getStory("next-story");
+            nextStory.start();
+        });
+    }
 }
 ```
