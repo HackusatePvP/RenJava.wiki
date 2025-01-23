@@ -130,8 +130,6 @@ UNDER CONSTRUCTION! ALL SCENES AND DOCUMENTATION WILL BE ADDED HERE SOON.
 ## Video Scene
 Video scenes is the first animation implementation for the framework. They allow you to add pre-rendered animations in form of a scene. With the current state of JavaFX and even Java these have severe limitations.
 
-For a general overview of how scenes and stories work please go to this wiki [page](https://github.com/HackusatePvP/RenJava/wiki/Scenes).
-
 ### Terminology
 Encoders: Encoders are the file format for media. Some media may have the same file extension but use different techniques to play. H.264 and H.265 have the same file extension '.mp4' but H.265 is an updated version of H.264.
 
