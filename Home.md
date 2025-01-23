@@ -1,11 +1,15 @@
 Wiki is under construction. There may be parts that are outdated and unfinished.
 
 ## Table of contents
-* [Getting Started](https://github.com/HackusatePvP/RenJava/wiki/Getting-Started)
-* [Characters](https://github.com/HackusatePvP/RenJava/wiki/Characters)
-* [Scenes and Stories](https://github.com/HackusatePvP/RenJava/wiki/Scenes)
-* [Events](https://github.com/HackusatePvP/RenJava/wiki/Events)
-* [Persistent Data](https://github.com/HackusatePvP/RenJava/wiki/Persistent-Data)
+* [Installation](https://github.com/HackusatePvP/RenJava/wiki/Getting-Started)
+* [Assets](https://github.com/HackusatePvP/RenJava/wiki/Default-Assets)
+* [Compiling](https://github.com/HackusatePvP/RenJava/wiki/Compiling-Project)
+* API
+  * [Character]()
+  * [Story](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story)
+  * [Scenes](https://github.com/HackusatePvP/RenJava/wiki/Scenes)
+  * [Events](https://github.com/HackusatePvP/RenJava/wiki/Events)
+  * [GUI](https://github.com/HackusatePvP/RenJava/wiki/Windows-Containers-Overlays)
 
 ## Source Issues
 Below are solutions to issues for the source code.
