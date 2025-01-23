@@ -16,11 +16,6 @@ public void example(Window window, Container container) {
 
   // Render to the screen
   window.render();
-
-  // This function does not do any rendering and is only useful for the engine and some advanced purposes.
-  // This will return a entry (key, value) where the key is the current pane (node) and the value is a collection of nodes (buttons, text, sliders, ect)
-  // Again not useful to 99% of users. So use the methods above to properly render.
-  container.render(); 
 }
 ```
 
