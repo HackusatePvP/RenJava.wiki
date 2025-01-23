@@ -1,9 +1,6 @@
 # Construction
 THIS PAGE IS UNDER CONSTRUCTION!
 
-## Before You Begin
-You must have completed the previous steps which include installing the framework and creating the main menu.
-
 # Stories
 Stories is the foundation of the novel. It is responsible for mapping and managing the scenes. Scenes are the frames within the game. You can view more about scenes [here]().
 
@@ -30,7 +27,7 @@ The 'init' function is used to add the scenes to the Story by using the `addScen
 ```java
 @Override
 public void init() {
-  // As of right now there is no Nar character. This will be created later down the road.
+  // As of right now there is no Nar character. This will be created later.
   addScene(new ImageScene("1", nar, "It's time to wake up again.", new ImageOverlay("stories/intro/introbg.png")));
 }
 ```
@@ -81,7 +78,7 @@ public class MyFirstStory extends Story {
 }
 ```
 
-You can also map stories within the story constructor. I do not recommend doing it this way but as I find it personally harder to keep track.
+You can also map stories within the story constructor. This will map the next story when the first one is constructed.
 ```java
 public class MyFirstStory extends Story {
     
@@ -112,7 +109,7 @@ public class MySecondStory extends Story {
 
 
 ## Branching Stories
-The main aspect of VN games are the different routes a player can take, the way a story can shape itself with the players decisions. The API was shaped around this idea and mechanic. Players can make choices by using the ChoiceScene.
+The main aspect of VN games are the different routes a player can take, the way a story can shape itself with the players decisions. The API was shaped around this idea and mechanic. One way a player can make decisions is with the ChoiceScene
 ```java
 ChoiceScene choiceScene = new ChoiceScene("4");
 choiceScene.addChoice(new Choice("help", "Help the injured women."));
