@@ -107,6 +107,14 @@ This error occurs when you compile your version with the wrong java version.
 
 RenJa is built using Java 21. Make sure your project sdk is set to java 21 and the compiler options inside your pom.xml. (RenJa may be using a different Java version. Check the [readme](https://github.com/HackusatePvP/RenJava)).
 
+### Black video scenes
+If a video scene is not rendering/black you are having an encoding issue. Windows 10 by default does not support HEVC (H.265) but Windows 11 does.
+For better compatibility use H.264. If your video is in H.265 you can use a video encoding program to change it.
+
+If you are using H.264 and you are still facing rendering issues, please ensure your video file is not corrupted. If you are on linux you may have to install drivers.
+
+Still having issue? Please create an issue report and provide your AGE APPROPERIATE video file. If your video file is not age appropriate re-create the issue with a video file that is. Also include your system information from the log file and your windows version information. 
+
 ## Contact/Issues
 If you have issues, please create an issue report. The issue report formats are not done but don't worry about the formats. For now, create a bug report for any and all issues.
 There is a no 'harm in asking' policy for the issue reports. You will not be punished or corrected for making the wrong report in a wrong format or even not using the formats.
