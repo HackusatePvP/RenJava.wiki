@@ -2,7 +2,7 @@
 THIS PAGE IS UNDER CONSTRUCTION!
 
 # Stories
-Stories is the foundation of the novel. It is responsible for mapping and managing the scenes. Scenes are the frames within the game. You can view more about scenes [here]().
+Stories is the foundation of the novel. It is responsible for mapping and managing the scenes. Scenes are the frames within the game. You can view more about scenes [here](https://github.com/HackusatePvP/RenJava/wiki/Scenes).
 
 ## Creating a Story
 To create a story we need to make a new class. I will call this `IntroStory` for example.
