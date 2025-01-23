@@ -55,6 +55,16 @@ Paste the following into the pom file after the `<properties>` configuration.
     </build>
 ```
 
+Now you will have to create a main class and extend RenJava. Make sure you implement the methods.
+```java
+
+@Game(name = "My Game", version = "1.0.0", author = "you")
+@Configuration(title = "{name} v{version}", width = 1920, height = 1080)
+public class MyGame extends RenJava {
+
+}
+```
+
 Next run `mvn clean install` within the IDE terminal or Maven side bar. You may have to install [Maven](https://maven.apache.org/download.cgi?.), instructions will be at the end of this page. Now download [RSDK] and place it into the root directory of your project file. The same location where the `pom.xml` file is. Now run `java -jar YOURRSDKFILE.jar --color blue` in a terminal. You can view all colors in the RSDK README.md file.
 
 ## Installing Maven on Windows
