@@ -5,8 +5,7 @@ The RenJava GUI consists of three main components; Windows, Containers, Overlays
 * Containers - Containers map and house all of the overlays. Containers can also contain sub-containers which is a container inside of a container. 
 * Overlays - Overlays are the visual elements like buttons or text. Overlays need to be added to a container for them to be rendered.
 
-Note, in order to properly render a container you must render the window. The containers render function does not actually render anything.
-```java
+Note, in order to properly render a container you must render the window.
 public void example(Window window, Container container) {
   // Clear the current window
   window.clearContainers();
