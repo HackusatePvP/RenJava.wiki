@@ -5,6 +5,9 @@
 - API
   - [Character]()
   - [Story](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story)
+    - [Story API](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story#story-api)
+    - [Mapping Stories](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story#mapping-stories)
+    - [Branching Stories](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story#branching-stories)
   - [Scenes](https://github.com/HackusatePvP/RenJava/wiki/Scenes)
     - [ImageScene](https://github.com/HackusatePvP/RenJava/wiki/Scenes#imagescene)
     - [AutoPlayScene](https://github.com/HackusatePvP/RenJava/wiki/Scenes#auto-play-scene)
