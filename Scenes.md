@@ -93,7 +93,7 @@ Like said previously, the image scene is your standard VN scene. It contains an 
 
 ![image](https://github.com/HackusatePvP/RenJava/assets/17661627/94bdcb79-e4a4-487b-a77d-936330a5e627)
 
-## Creating an ImageScene
+### Creating an ImageScene
 Below is the current API documentation which explains some of the parameters needed to create an ImageScene. All RenScene's need to be in a story to be properly rendered and handled by the engine.
 
 ```java
@@ -125,7 +125,34 @@ public void init() {
 ```
 
 ## Auto-Play Scene
-UNDER CONSTRUCTION! ALL SCENES AND DOCUMENTATION WILL BE ADDED HERE SOON.
+AutoPlay scenes are the same as an ImageScene. Once the scene finishes playing which is set by the duration, the next scene is automatically played.
+
+### Create an AutoPlayerScene
+Below is an example of the API. It is the same as an ImageScene with the addition of a duration. The duration is the duration until the next scene is played. The duration is measured in milliseconds. 1000 milliseconds ~ 1 second. 
+
+```java
+/**
+* Creates an AutoPlayScene which automatically plays the next scene once timer ends.
+* The parameters are the same as an {@link ImageScene}.
+*
+* @param id The ID used to identify the scene.
+* @param character The character who is talking. Pass null if no character is talking in the scene. If null, a textbox will not be rendered.
+* @param dialogue The dialogue of the character. Pass null or an empty string if no one is talking.
+* @param backgroundImage The background image loader for the scene. Pass null to render a black screen.
+* @param duration The duration of the scene.
+*/
+public AutoPlayScene(String id, @Nullable Character character, @Nullable String dialogue, ImageOverlay backgroundImage, int duration) {}
+```
+
+Below is an example for how it would be implemented into a Story.
+```java
+public void init() {
+    // First create the scene.
+    AutoPlayScene scene = new AutoPlayScene("1", character "Dialogue", new ImageOverlay("image.png", 3000)); // After 3 seconds the next scene would play.
+    // Add the scene to the story.
+    addScene(scene);
+}
+```
 
 ## Video Scene
 Video scenes is the first animation implementation for the framework. They allow you to add pre-rendered animations in form of a scene. With the current state of JavaFX and even Java these have severe limitations.
