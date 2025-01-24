@@ -10,7 +10,7 @@ public class TestAddon {
 }
 ```
 
-Now locate the `pom.xml' file. This step is a little tricky so pay close attention. You will need to add your games project as a dependency. This information is completely different from person to person. Open your project with an IDEA and copy the `<groupID>`, '<artifactID>`, `<version>` into your addons `pom.xml`. Below is a rough example, paste below the `<properties>` configuration.
+Now locate the `pom.xml` file. This step is a little tricky so pay close attention. You will need to add your games project as a dependency. This information is completely different from person to person. Open your project with an IDEA and copy the `<groupID>`, '<artifactID>`, `<version>` into your addons `pom.xml`. Below is a rough example, paste below the `<properties>` configuration.
 
 ```xml
     <!-- Instead of using the RenJava framework, you use your game instead. -->
