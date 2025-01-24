@@ -229,6 +229,7 @@ resources
             └─ packed images.png
         └─media
             └─ packed media.mp4
+    └─build.info
 ```
 
 ## Contruction
