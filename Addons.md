@@ -211,24 +211,24 @@ Addon.zip
     └addons
         └test-addon.jar
     └─game
-        └audio
-            └packed audio.mp3
+        └─audio
+            └─packed audio.mp3
         └─images
-            └ packed image.png
-        └media
-            └packed media.mp4
+            └─ packed image.png
+        └─media
+            └─packed media.mp4
 ```
 
-The user would then have to extract the zip contents to root directory of the game. The other way is to include the assets within the `resources` folder. The downside is the assets will not replace the current ones. There is a slight performance impact as the assets will be moved into the game folder when accessed. 
+The user would then have to extract the zip contents to root directory of the game. The other way is to include the assets within the `resources/game/`. You must create the `game` subdirectory as RenJava will only detect files in this directory. Once the addon is loaded, the files are moved from class-path (jar file) into the game folder. This will replace files with the addon version if they're duplicates.
 ```
 resources
-    └game
-        └audio
-            └ packed audio.mp3
-        └images
-            └ packed images.png
-        └media
-            └ packed media.mp4
+    └─game
+        └─audio
+            └─ packed audio.mp3
+        └─images
+            └─ packed images.png
+        └─media
+            └─ packed media.mp4
 ```
 
 ## Contruction
