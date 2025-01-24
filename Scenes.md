@@ -124,6 +124,20 @@ public void init() {
 }
 ```
 
+### ImageOverlay
+You will need to use an ImageOverlay to load an image onto a scene. Images should be located inside the images folder, `/game/images/`. You can load images from a specific directory, but it's not recommended.
+
+```java
+public void foo() {
+    // The string is the image path from the "images" directory.
+    ImageOverlay image = new ImageOverlay("image.png"); // The file location would be, 'MyGame/game/images/image.png'
+
+    image = new ImageOverlay("intro/image.png"); // The file location would be, 'MyGame/game/images/intro/image.png'
+
+    image = new ImageOverlay("game/other/", "image.png"); // The file location would be, 'MyGame/game/other/image.png'
+}
+```
+
 ## Auto-Play Scene
 AutoPlay scenes are the same as an ImageScene. Once the scene finishes playing which is set by the duration, the next scene is automatically played.
 
