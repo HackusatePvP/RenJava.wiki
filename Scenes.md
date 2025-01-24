@@ -168,6 +168,48 @@ public void init() {
 }
 ```
 
+## Interactable Scenes
+InteractableScene is a scene which the engine does not automatically handle. These events have to be ended by game logic. The point of these is to allow user interaction. A good example would be a map. A map may have different locations and areas. A player would have to click on a specific area to progress. These will be adapted to support mini games in the future.
+
+The API is very bare bones as it's meant to be dictated by the developer. The only things required are an ID and a background image.
+```java
+    /**
+     * Creates an InteractableScene object representing an interactable scene in the RenJava framework.
+     * Interactable scenes are scenes that allow player interaction, such as maps and playable areas.
+     * These scenes typically enable players to move between locations and trigger character events.
+     * Unlike image scenes, InteractableScene does not automatically end. You need to add your own code to end these scenes and trigger events.
+     * To handle events, make use of the {@link me.piitex.renjava.events.EventListener} interface.
+     *
+     * <p>
+     * To create an InteractableScene, provide a unique identifier (id) and the background image for the scene.
+     * The id is used to identify the scene and can be used to retrieve the scene later.
+     * The background image sets the visual background for the scene.
+     * </p>
+     *
+     * <p>
+     * Example usage:
+     * <pre>{@code
+     * ImageLoader backgroundImage = new ImageLoader("background.png");
+     * InteractableScene scene = new InteractableScene("myScene", backgroundImage);
+     * }</pre>
+     * </p>
+     *
+     * @param id                The unique identifier for the scene.
+     * @param backgroundImage  The background image for the scene.
+     *
+     * @see RenScene
+     * @see Overlay
+     * @see EventListener
+     */
+    public InteractableScene(String id, ImageOverlay backgroundImage) {}
+```
+
+## Input Scenes
+UNDER CONSTRUCTION
+
+## Choice Scenes
+UNDER CONSTRUCTION
+
 ## Video Scene
 Video scenes is the first animation implementation for the framework. They allow you to add pre-rendered animations in form of a scene. With the current state of JavaFX and even Java these have severe limitations.
 
@@ -210,8 +252,8 @@ All media should be placed inside of the 'media' directory. You can create subfo
 game
 └─media
     └─intro
-      │   intro.mp4
-      │   ...
+        └─intro.mp4
+        └─...
 ```
 
 #### Fit to Container
