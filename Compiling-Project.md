@@ -1,21 +1,25 @@
 # Compiling
-Compiling is the process in which you create an executable for your application. For Java this would be a `.jar` file. To compile run `mvn clean install`. You can do this inside of the Maven control panel.
+This page assumes you built your project with RSDK or RSDK-GUI.
 
-## Compilation Errors
-If you get errors while compiling ensure you are using the correct Java version. Make sure your project SDK is set the correct Java version. Make sure your Language level is set the correct Java version. Make sure your module is set to the correct Java version. Make sure you are connected to the internet.
+You will have to compile your project every time you modify the code. Compiling is different for every IDEA.
 
-## Executing Jar File
-Before you can execute the jar file you must place the jar file into your game folder `Your Game Name-version` (Hero Adventure-1.0). You should have done this step when installing assets. Next place the jar file inside of that directory.
+### Intellij
+To compile in Intellij you have to navigate to the `Maven` sidebar (Right side of the window under Notifications). Expand `Lifecycle` select both `clean` and `install`. (To select both you might need to hold `ctrl`. You can also run them separately in that order.) Press the green triangle run button on the top.
 
-![image](https://github.com/HackusatePvP/RenJava/assets/17661627/68ef4fc1-1b25-4632-9cfe-c41fbc6cbfca)
+### Eclipse
+Instructions unknown
 
-Next create a new file called `start.bat` (`start.sh` for linux). Add the following code to the file.
-```sh
-java -jar Your Jar File Name.jar
-```
+### Visual Studio
+Instructions unknown
 
-Now launch the jar file. If you get an error that says `java is not recognize as an internal or external command.` Run the file within Intellij.
-Now your application should start and you should see a window pop up. Please note that the above is not the solution to the problem. You must have Java installed onto your computer.
+### Command Line
+If you have Maven installed onto windows you can use the terminal or command prompt.
 
-## Distributing Game
-This part of the wiki is under construction. 
+Use `cd` to navigate to your projects directory or if you are on windows 11 use the `open terminal` in the right-clicked menu. Once in your projects directory type `mvn clean install`.
+
+### Results
+The console or command prompt will tell you the results of the build. If the build passed, the jar file will be inside of the `target` directory. There might be two jars. `orginial-yourjar.jar` and `yourjar.jar`. Never use the `original-`.
+
+## Moving Jar
+You will have to move the compiled jar-file from your `target` directory into your environment directory. Overwrite the file. Now run the `debug.bat`.
+
