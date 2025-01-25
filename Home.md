@@ -5,11 +5,21 @@ Wiki is under construction. There may be parts that are outdated and unfinished.
 * [Assets](https://github.com/HackusatePvP/RenJava/wiki/Default-Assets)
 * [Compiling](https://github.com/HackusatePvP/RenJava/wiki/Compiling-Project)
 * API
+  * [Addons](https://github.com/HackusatePvP/RenJava/wiki/Addons#addons)
   * [Character](https://github.com/HackusatePvP/RenJava/wiki/Characters)
-  * [Story](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story)
-  * [Scenes](https://github.com/HackusatePvP/RenJava/wiki/Scenes)
   * [Events](https://github.com/HackusatePvP/RenJava/wiki/Events)
   * [GUI](https://github.com/HackusatePvP/RenJava/wiki/Windows-Containers-Overlays)
+  * [Story](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story)
+  * * [Story API](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story#story-api)
+    * [Mapping Stories](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story#mapping-stories)
+    * [Branching Stories](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story#branching-stories)
+  * [Scenes](https://github.com/HackusatePvP/RenJava/wiki/Scenes)
+    * [ImageScene](https://github.com/HackusatePvP/RenJava/wiki/Scenes#imagescene)
+    * [AutoPlayScene](https://github.com/HackusatePvP/RenJava/wiki/Scenes#auto-play-scene)
+    * [InteractableScene](https://github.com/HackusatePvP/RenJava/wiki/Scenes#interactable-scenes)
+    * [InputScene](https://github.com/HackusatePvP/RenJava/wiki/Scenes#input-scenes)
+    * [ChoiceScene](https://github.com/HackusatePvP/RenJava/wiki/Scenes#choice-scenes)
+    * [VideoScene](https://github.com/HackusatePvP/RenJava/wiki/Scenes#video-scene)
 
 ## Source Issues
 Below are solutions to issues for the source code.
