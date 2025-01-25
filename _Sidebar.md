@@ -4,7 +4,7 @@
   - [Compiling/Building Project](https://github.com/HackusatePvP/RenJava/wiki/Compiling-Project)
 - API
   - [Addons](https://github.com/HackusatePvP/RenJava/wiki/Addons#addons)
-  - [Character]()
+  - [Character](https://github.com/HackusatePvP/RenJava/wiki/Characters)
   - [Events](https://github.com/HackusatePvP/RenJava/wiki/Events)
   - [GUI](https://github.com/HackusatePvP/RenJava/wiki/Windows-Containers-Overlays)
   - [Story](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story)
