@@ -2,7 +2,6 @@ Wiki is under construction. There may be parts that are outdated and unfinished.
 
 ## Table of contents
 * [Installation](https://github.com/HackusatePvP/RenJava/wiki/Getting-Started)
-* [Assets](https://github.com/HackusatePvP/RenJava/wiki/Default-Assets)
 * [Compiling](https://github.com/HackusatePvP/RenJava/wiki/Compiling-Project)
 * API
   * [Addons](https://github.com/HackusatePvP/RenJava/wiki/Addons#addons)
