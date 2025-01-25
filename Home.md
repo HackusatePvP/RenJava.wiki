@@ -5,7 +5,7 @@ Wiki is under construction. There may be parts that are outdated and unfinished.
 * [Assets](https://github.com/HackusatePvP/RenJava/wiki/Default-Assets)
 * [Compiling](https://github.com/HackusatePvP/RenJava/wiki/Compiling-Project)
 * API
-  * [Character]()
+  * [Character](https://github.com/HackusatePvP/RenJava/wiki/Characters)
   * [Story](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story)
   * [Scenes](https://github.com/HackusatePvP/RenJava/wiki/Scenes)
   * [Events](https://github.com/HackusatePvP/RenJava/wiki/Events)
