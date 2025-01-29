@@ -1,5 +1,5 @@
 # Addons
-Addons are used to add additional content without modifying the source release. They can be used to create DLC and tools. Below will explain how to create an addon and most of the API. Addons are located in the addons directory. `game/addons/`
+Addons are used to add additional content without modifying the source release. They can be used to create DLC and tools. Below will explain how to create an addon and most of the API. Addons are located in the addons directory. `basedir/addons`
 
 ## Creating an Addon
 I'm going to assume you have some familiarity with Maven. You can always use your games project as an example.
