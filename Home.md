@@ -9,7 +9,7 @@ Wiki is under construction. There may be parts that are outdated and unfinished.
   * [Events](https://github.com/HackusatePvP/RenJava/wiki/Events)
   * [GUI](https://github.com/HackusatePvP/RenJava/wiki/Windows-Containers-Overlays)
   * [Story](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story)
-  * * [Story API](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story#story-api)
+    * [Story API](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story#story-api)
     * [Mapping Stories](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story#mapping-stories)
     * [Branching Stories](https://github.com/HackusatePvP/RenJava/wiki/Creating-Story#branching-stories)
   * [Scenes](https://github.com/HackusatePvP/RenJava/wiki/Scenes)
