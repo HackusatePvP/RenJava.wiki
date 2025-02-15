@@ -2,7 +2,7 @@
 This will be a full guide to distributing games, addons, and updates. Note, RenJava does not natively support Steam releases.
 
 ## Game
-There are a few ways you can distribute your game. The best way is to pack the game environment into a compress archive. The most standard compress archive is `zip`. They're are other zip formats but operating systems won't natively support them. You can use zipping tools such as [7Zip](https://www.7-zip.org) and [WinRar](https://www.win-rar.com).
+There are a few ways you can distribute your game. The best way is to pack the game environment into a compress archive. The most standard compress archive is `zip`. There are other zip formats but operating systems won't natively support them. You can use zipping tools such as [7Zip](https://www.7-zip.org) and [WinRar](https://www.win-rar.com).
 
 The zip file should be as follows. Please make sure you have a root directory in the zip.
 ```
@@ -16,7 +16,7 @@ MyGame-1.0.0.zip
     └─MyGame.jar
 ```
 
-### Assets
+## Assets
 Assets make up 99% of your games file size. You can distribute the assets with the games jar file. A higher jar file size will result in higher resource usage for the JVM. It is recommended to pack the assets with the zip rather than the jar file.
 ```
 file.jar
@@ -56,7 +56,7 @@ src
           └─media
 ```
 
-### Exclude
+## Exclude
 Some files you may want to exclude. The `renjava` directory does not have to be distributed. You can also exclude `debug.bat`, `debug.sh` and the `logs` folder if you have it.
 
 ## Updating Game
